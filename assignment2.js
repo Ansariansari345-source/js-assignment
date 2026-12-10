@@ -237,63 +237,63 @@
 
 // // Chapter (35 - 40)
 // Student Marks
-var studentName = prompt("Enter student name:");
-var marks1 = Number(prompt("Enter subject 1 marks:"));
-var marks2 = Number(prompt("Enter subject 2 marks:"));
-var marks3 = Number(prompt("Enter subject 3 marks:"));
+// var studentName = prompt("Enter student name:");
+// var marks1 = Number(prompt("Enter subject 1 marks:"));
+// var marks2 = Number(prompt("Enter subject 2 marks:"));
+// var marks3 = Number(prompt("Enter subject 3 marks:"));
 
-// Function to calculate total marks
-function calculateTotal(m1, m2, m3) {
-    return m1 + m2 + m3;
-}
+// // Function to calculate total marks
+// function calculateTotal(m1, m2, m3) {
+//     return m1 + m2 + m3;
+// }
 
-// Function to calculate percentage
-function calculatePercentage(total) {
-    return total / 300 * 100;
-}
+// // Function to calculate percentage
+// function calculatePercentage(total) {
+//     return total / 300 * 100;
+// }
 
-// Calculate result
-var total = calculateTotal(marks1, marks2, marks3);
-var percentage = calculatePercentage(total);
+// // Calculate result
+// var total = calculateTotal(marks1, marks2, marks3);
+// var percentage = calculatePercentage(total);
 
-// Display result
-console.log("Student Name: " + studentName);
-console.log("Total Marks: " + total);
-console.log("Percentage: " + percentage + "%");
+// // Display result
+// console.log("Student Name: " + studentName);
+// console.log("Total Marks: " + total);
+// console.log("Percentage: " + percentage + "%");
 
-// Grade using switch
-var grade;
+// // Grade using switch
+// var grade;
 
-if (percentage >= 80) {
-    grade = "A";
-}
-else if (percentage >= 70) {
-    grade = "B";
-}
-else if (percentage >= 60) {
-    grade = "C";
-}
-else {
-    grade = "F";
-}
+// if (percentage >= 80) {
+//     grade = "A";
+// }
+// else if (percentage >= 70) {
+//     grade = "B";
+// }
+// else if (percentage >= 60) {
+//     grade = "C";
+// }
+// else {
+//     grade = "F";
+// }
 
-switch (grade) {
-    case "A":
-        console.log("Grade: A - Excellent");
-        break;
+// switch (grade) {
+//     case "A":
+//         console.log("Grade: A - Excellent");
+//         break;
 
-    case "B":
-        console.log("Grade: B - Good");
-        break;
+//     case "B":
+//         console.log("Grade: B - Good");
+//         break;
 
-    case "C":
-        console.log("Grade: C - Average");
-        break;
+//     case "C":
+//         console.log("Grade: C - Average");
+//         break;
 
-    case "F":
-        console.log("Grade: F - Fail");
-        break;
+//     case "F":
+//         console.log("Grade: F - Fail");
+//         break;
 
-    default:
-        console.log("Invalid Grade");
-}
+//     default:
+//         console.log("Invalid Grade");
+// }
