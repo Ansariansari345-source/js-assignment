@@ -17,7 +17,7 @@
 // alert("Hello " + name + " your birth year is "  + birthYear);
 
 
-//2. Smart Supermarket Bill Splitter.
+// 2. Smart Supermarket Bill Splitter.
 // var shirt = prompt("Enter shirt price");
 // console.log("shirt: "+ shirt);
 
@@ -43,7 +43,7 @@
 // alert("perperson: "+ perPerson); 
 
 
-//3. Interactive CLI Calculator.
+// 3. Interactive CLI Calculator.
 // var num1 = prompt("Enter first number:");
 // console.log(num1);
 
@@ -86,7 +86,7 @@
 // }
 
 
-//6. Interactive Quiz & Grade System.
+// 6. Interactive Quiz & Grade System.
 // var score = 0;
 
 // //quize 1
